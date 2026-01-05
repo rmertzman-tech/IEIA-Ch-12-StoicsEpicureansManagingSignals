@@ -1,1 +1,1658 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="shortcut icon" href="./favicon.ico"/><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/><meta http-equiv="Pragma" content="no-cache"/><meta http-equiv="Expires" content="0"/><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"/><meta name="theme-color" content="#000000"/><title>Office Scripts</title><script>var url=window.location.href,isLocal=0===url.indexOf("https://localhost:3003/");window.OsfOptOut=isLocal,window.useAssociatedActionsOnly=!0</script><style>*,::after,::before{padding:0;margin:0;-webkit-box-sizing:inherit;box-sizing:inherit}html{font-size:62.5%}body{font-family:"Segoe UI Web (Arabic)","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",sans-serif!important;color:#323b3a;font-size:14px;-webkit-box-sizing:border-box;box-sizing:border-box;overscroll-behavior-y:none;background-color:#fff;overflow:hidden}#loadingWrapper{background:#f5f5f5;width:100%;height:100%;position:absolute}#loading{position:absolute;z-index:2000000;color:#212121;background:#f5f5f5;height:100%;width:100%;display:-webkit-box;display:-ms-flexbox;display:flex;-webkit-box-orient:vertical;-webkit-box-direction:normal;-ms-flex-direction:column;flex-direction:column;-webkit-box-align:center;-ms-flex-align:center;align-items:center;-webkit-box-pack:center;-ms-flex-pack:center;justify-content:center}#loading>img{height:120px;margin-bottom:15px}#loading>h1{color:#666;margin-top:10px;margin-bottom:10px;margin-left:8px}#loading>h2{color:#999;max-width:250px;text-align:center}#loading>a{color:#999!important;margin-top:10px}@media only screen and (max-width:500px){#loading>pre{padding:0 30px}}#loading>.loading-indicator{-webkit-box-sizing:border-box;box-sizing:border-box;text-align:center;border:2px solid #9fcdb3;border-top:2px solid #217346;border-radius:50%;width:30px;height:30px;animation:loading-animation 1s linear infinite}@-webkit-keyframes loading-animation{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}@keyframes loading-animation{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}#errorRoot{height:100%;width:100%;display:block;padding:0 1.6rem 1.6rem;background:#f5f5f5;height:100vh;min-height:100vh;width:100%;display:flex;flex-direction:column}#errorRoot label{display:block;padding-top:5px;padding-bottom:5px}#errorRoot #errorHeader{font-size:15px;font-weight:600}#errorRoot #errorDescription{font-size:12px}#errorRoot #errorFooter{font-size:12px}#errorRoot .endJustifiedFlexWrapper{width:100%;display:flex;justify-content:flex-end}#errorRoot button{background-color:#217346;color:#fff;font-size:12px;font-weight:600;min-width:80px;height:2.6rem;border-color:transparent;outline:transparent;border-width:1px;border-radius:2px;margin-top:2.4rem}#errorRoot button:hover{background-color:#0f522d}#errorRoot button:active{background-color:#084121}#errorRoot pre{font-size:100%;color:#999;margin-top:10px;max-height:50%;max-width:100%;padding:0 80px;word-break:break-all;white-space:pre-wrap;overflow-y:auto}</style><meta name="Content-Security-Policy" content="default-src 'none' ; script-src 'self' 'unsafe-inline' https://alcdn.msauth.net https://appsforoffice.microsoft.com ; img-src 'self' data: ; style-src 'unsafe-inline' ; font-src 'self' data: https://res-1.cdn.office.net https://spoprod-a.akamaihd.net ; frame-src 'self' *.test.arbitraryrunner.com *.runtime.arbitraryrunner.com *.officescripts.microsoftusercontent.com *.gcc.officescripts.microsoftusercontent.com https://telemetryservice.firstpartyapps.oaspapps.com https://login.microsoftonline.com https://microsoft-onmicrosoft-com.access.mcas.ms ; connect-src 'self' https://api.test.arbitraryrunner.com https://api.runtime.arbitraryrunner.com https://api.officescripts.microsoftusercontent.com https://api.gcc.officescripts.microsoftusercontent.com https://login.microsoftonline.com https://browser.events.data.microsoft.com https://graph.microsoft.com https://*.powerautomate.com https://*.events.data.microsoft.com https://*.api.flow.microsoft.com https://res.cdn.office.net https://login.live.com https://*.access.mcas.ms https://*.access.mcas-gov.ms https://eu-mobile.events.data.microsoft.com https://microsoft-my.sharepoint-df.com ; require-trusted-types-for 'script' ; trusted-types script-url#webpack officejs officejs-domparser officejs-url ;"><script>(()=>{"use strict";var e={},a={};function t(r){var c=a[r];if(void 0!==c)return c.exports;var f=a[r]={id:r,loaded:!1,exports:{}};return e[r].call(f.exports,f,f.exports,t),f.loaded=!0,f.exports}t.m=e,t.amdO={},(()=>{var e=[];t.O=(a,r,c,f)=>{if(!r){var o=1/0;for(i=0;i<e.length;i++){r=e[i][0],c=e[i][1],f=e[i][2];for(var d=!0,n=0;n<r.length;n++)(!1&f||o>=f)&&Object.keys(t.O).every((e=>t.O[e](r[n])))?r.splice(n--,1):(d=!1,f<o&&(o=f));if(d){e.splice(i--,1);var b=c();void 0!==b&&(a=b)}}return a}f=f||0;for(var i=e.length;i>0&&e[i-1][2]>f;i--)e[i]=e[i-1];e[i]=[r,c,f]}})(),t.n=e=>{var a=e&&e.__esModule?()=>e.default:()=>e;return t.d(a,{a:a}),a},(()=>{var e,a=Object.getPrototypeOf?e=>Object.getPrototypeOf(e):e=>e.__proto__;t.t=function(r,c){if(1&c&&(r=this(r)),8&c)return r;if("object"==typeof r&&r){if(4&c&&r.__esModule)return r;if(16&c&&"function"==typeof r.then)return r}var f=Object.create(null);t.r(f);var o={};e=e||[null,a({}),a([]),a(a)];for(var d=2&c&&r;"object"==typeof d&&!~e.indexOf(d);d=a(d))Object.getOwnPropertyNames(d).forEach((e=>o[e]=()=>r[e]));return o.default=()=>r,t.d(f,o),f}})(),t.d=(e,a)=>{for(var r in a)t.o(a,r)&&!t.o(e,r)&&Object.defineProperty(e,r,{enumerable:!0,get:a[r]})},t.f={},t.e=e=>Promise.all(Object.keys(t.f).reduce(((a,r)=>(t.f[r](e,a),a)),[])),t.u=e=>8227===e?"8227.2685c23d.js":9342===e?"9342.96f561fc.js":1773===e?"1773.b3f83937.js":3677===e?"3677.773da6b5.js":5183===e?"5183.286cdd2d.js":({932:"run-from-button",1715:"LocalStorageConsent",2178:"notfound",3275:"LocalStorageWorkbook",3293:"LocalStorageUsers",4261:"office.script.sync",4835:"office.script.synchronous.intellisense.types",5225:"LocalStorageVersion",5560:"LocalStorageAdmin",6008:"editor",7504:"office.script.synchronous.library",7537:"office.script.synchronous.intellisense.synchronous.preview",7594:"about",8456:"office.script.synchronous.intellisense.batch",8773:"power-automate",8943:"office.script.synchronous.intellisense.synchronous",9777:"recorder"}[e]||e)+"."+{50:"81bcfa68",54:"521f77d4",362:"911f4102",402:"b5aa3350",559:"ed33d5cb",564:"82b4bc74",572:"81b12834",632:"23fb020f",658:"7c9b90a8",672:"1f01c427",738:"e1d1b77b",787:"4d656b86",865:"7f015726",932:"11bb811f",962:"519af2f7",968:"72801b8d",974:"380e6dfc",976:"7afb2f9d",1042:"1eaf8078",1072:"e11df580",1106:"1cb898df",1128:"68d940ac",1244:"78d6f28d",1250:"78124570",1299:"7643e421",1354:"817abaa1",1374:"4b32fb42",1444:"d2df1f22",1468:"a0e19e50",1514:"03d179ad",1551:"304309d5",1634:"49d1a06f",1674:"d0808f02",1715:"a5540e66",1717:"dcfa50f7",1770:"98549e90",1790:"29f1e6ac",1859:"ec0ad7a1",1994:"fba1019d",2156:"ad9a65d1",2178:"aaad3989",2200:"c2c829be",2210:"6d74fbd2",2326:"9cc3b739",2338:"b0be70f1",2362:"dcd3bcf0",2442:"cdd85337",2481:"9e2fdb58",2573:"f914161e",2653:"feaeff71",2674:"81ec70db",2870:"d2be7913",3039:"e106e3b8",3040:"b5aa3efd",3126:"8edae53d",3164:"69d671e1",3201:"3dc1325e",3205:"6635bcc4",3275:"a6e7bf8f",3282:"177de2a6",3293:"ac939ba3",3329:"cca779ce",3420:"2dd4a226",3430:"c8382908",3763:"a73d61e5",3892:"89021d6d",4058:"c450e201",4063:"324934b7",4094:"776a3f68",4128:"4b681774",4170:"b44717c5",4183:"277cb7e6",4210:"41f27a4a",4240:"2c8417de",4261:"b8dd2068",4346:"6ab37e06",4358:"c8125f73",4470:"09ba3d57",4474:"8bbd1ae0",4517:"1cd1e537",4642:"aa4d3d64",4733:"4adea50e",4751:"2708452e",4754:"905d2606",4770:"a10e8b96",4782:"02123cad",4822:"757f6675",4835:"fed22594",4930:"87f6cbb8",5031:"694702b5",5058:"8e83f4c3",5092:"31dfd669",5142:"ebb12d06",5156:"4f1b061b",5164:"a9a9cdd7",5225:"f60306da",5318:"9ef07e23",5346:"6e28784c",5352:"d8ef9633",5354:"eb732b35",5420:"af4e5929",5473:"bf03dfb4",5520:"a4e12754",5560:"1fef5e92",5621:"705da866",5662:"b745c97f",5758:"eec2b250",5874:"ab9c76da",5891:"268b9162",5902:"93a94cd3",5916:"f07765d1",5953:"e2f09aed",5993:"8d9896be",6008:"9f7f72b7",6026:"d1eb290b",6034:"387cf54a",6077:"54e11233",6082:"6eaf6a22",6128:"a69e2e62",6130:"6f6abd14",6188:"de3de6b8",6223:"1150de1d",6295:"6ab4d76c",6444:"f3cbdf5a",6471:"e9110fc3",6499:"dea73694",6510:"73064308",6561:"2ae993c1",6592:"a43f01f0",6608:"06a0276c",6676:"cf6e3587",6738:"a00cf008",6748:"be2efb93",6786:"9f25b074",6898:"54fde2c4",6900:"3f4c619c",6981:"00de31d9",7244:"2f87824e",7254:"a369c600",7374:"2742a26b",7397:"ae50f701",7421:"b1e4dfaa",7432:"6fb543f0",7498:"e65ec1a2",7504:"29fa7b01",7537:"5b881c8e",7594:"407991b6",7694:"86d438db",7771:"695d51f1",7801:"c11fdfb0",7868:"ce781019",7873:"f4bf310c",7886:"83ce6ecc",7911:"6f5f6387",7923:"eb02ee5c",7925:"9c6eec39",7940:"40cb16c9",7952:"37b6a30e",8006:"059d55f2",8172:"5587b14c",8196:"818d0cb3",8206:"7cc9a0ed",8226:"118367fb",8314:"48c2670f",8328:"0a9aeab9",8330:"ee47ae48",8346:"f0f504b7",8411:"0666b8a7",8428:"8d0eb7d9",8456:"e5dc90cd",8566:"10a31ca7",8595:"f76c6c55",8688:"f33028fd",8752:"29b52b4d",8773:"a8c42a9d",8811:"677a8a15",8834:"575a2f56",8888:"37c5fc8d",8943:"82ffd9b9",8962:"32d79b90",8974:"a2034698",9108:"b6a2cf00",9110:"ac3633d5",9118:"e061e68a",9185:"229f2b29",9246:"49585332",9306:"2e157809",9327:"789d9b87",9347:"8a1e50c2",9441:"7247451c",9442:"4bcb482a",9450:"bd980b17",9520:"fffff7e9",9559:"00a2e62c",9618:"b98ea1d7",9682:"86f43b61",9698:"6c5902a2",9730:"921100d5",9777:"226e07d1",9858:"209d19bd",9958:"f23c0617"}[e]+".chunk.js",t.miniCssF=e=>"static/css/"+e+".9095b267.chunk.css",t.g=function(){if("object"==typeof globalThis)return globalThis;try{return this||new Function("return this")()}catch(e){if("object"==typeof window)return window}}(),t.hmd=e=>((e=Object.create(e)).children||(e.children=[]),Object.defineProperty(e,"exports",{enumerable:!0,set:()=>{throw new Error("ES Modules may not assign module.exports or exports.*, Use ESM export syntax, instead: "+e.id)}}),e),t.o=(e,a)=>Object.prototype.hasOwnProperty.call(e,a),(()=>{var e={},a="maker-code-editor:";t.l=(r,c,f,o)=>{if(e[r])e[r].push(c);else{var d,n;if(void 0!==f)for(var b=document.getElementsByTagName("script"),i=0;i<b.length;i++){var s=b[i];if(s.getAttribute("src")==r||s.getAttribute("data-webpack")==a+f){d=s;break}}d||(n=!0,(d=document.createElement("script")).charset="utf-8",d.timeout=120,t.nc&&d.setAttribute("nonce",t.nc),d.setAttribute("data-webpack",a+f),d.src=t.tu(r)),e[r]=[c];var l=(a,t)=>{d.onerror=d.onload=null,clearTimeout(u);var c=e[r];if(delete e[r],d.parentNode&&d.parentNode.removeChild(d),c&&c.forEach((e=>e(t))),a)return a(t)},u=setTimeout(l.bind(null,void 0,{type:"timeout",target:d}),12e4);d.onerror=l.bind(null,d.onerror),d.onload=l.bind(null,d.onload),n&&document.head.appendChild(d)}}})(),t.r=e=>{"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},(()=>{var e;t.tt=()=>{if(void 0===e&&(e={createScriptURL:e=>e},"undefined"!=typeof trustedTypes&&trustedTypes.createPolicy))try{e=trustedTypes.createPolicy("script-url#webpack",e)}catch(e){console.warn('Could not create trusted-types policy "script-url#webpack"')}return e}})(),t.tu=e=>t.tt().createScriptURL(e),t.p="./",(()=>{var e=e=>new Promise(((a,r)=>{var c=t.miniCssF(e),f=t.p+c;if(((e,a)=>{for(var t=document.getElementsByTagName("link"),r=0;r<t.length;r++){var c=(o=t[r]).getAttribute("data-href")||o.getAttribute("href");if("stylesheet"===o.rel&&(c===e||c===a))return o}var f=document.getElementsByTagName("style");for(r=0;r<f.length;r++){var o;if((c=(o=f[r]).getAttribute("data-href"))===e||c===a)return o}})(c,f))return a();((e,a,t,r)=>{var c=document.createElement("link");c.rel="stylesheet",c.type="text/css",c.onerror=c.onload=f=>{if(c.onerror=c.onload=null,"load"===f.type)t();else{var o=f&&("load"===f.type?"missing":f.type),d=f&&f.target&&f.target.href||a,n=new Error("Loading CSS chunk "+e+" failed.\n("+d+")");n.code="CSS_CHUNK_LOAD_FAILED",n.type=o,n.request=d,c.parentNode.removeChild(c),r(n)}},c.href=a,document.head.appendChild(c)})(e,f,a,r)})),a={4577:0};t.f.miniCss=(t,r)=>{a[t]?r.push(a[t]):0!==a[t]&&{8330:1}[t]&&r.push(a[t]=e(t).then((()=>{a[t]=0}),(e=>{throw delete a[t],e})))}})(),(()=>{t.b=document.baseURI||self.location.href;var e={4577:0};t.f.j=(a,r)=>{var c=t.o(e,a)?e[a]:void 0;if(0!==c)if(c)r.push(c[2]);else if(4577!=a){var f=new Promise(((t,r)=>c=e[a]=[t,r]));r.push(c[2]=f);var o=t.p+t.u(a),d=new Error;t.l(o,(r=>{if(t.o(e,a)&&(0!==(c=e[a])&&(e[a]=void 0),c)){var f=r&&("load"===r.type?"missing":r.type),o=r&&r.target&&r.target.src;d.message="Loading chunk "+a+" failed.\n("+f+": "+o+")",d.name="ChunkLoadError",d.type=f,d.request=o,c[1](d)}}),"chunk-"+a,a)}else e[a]=0},t.O.j=a=>0===e[a];var a=(a,r)=>{var c,f,o=r[0],d=r[1],n=r[2],b=0;if(o.some((a=>0!==e[a]))){for(c in d)t.o(d,c)&&(t.m[c]=d[c]);if(n)var i=n(t)}for(a&&a(r);b<o.length;b++)f=o[b],t.o(e,f)&&e[f]&&e[f][0](),e[f]=0;return t.O(i)},r=self.webpackChunkmaker_code_editor=self.webpackChunkmaker_code_editor||[];r.forEach(a.bind(null,0)),r.push=a.bind(null,r.push.bind(r))})(),t.nc=void 0})()</script><script defer="defer" src="./7781.310041a4.js"></script><script defer="defer" src="./7448.76dca5dc.js"></script><script defer="defer" src="./3689.4ed7266c.js"></script><script defer="defer" src="./3735.2d6a02bc.js"></script><script defer="defer" src="./main.a69748e5.js"></script><link href="./static/css/main.cc196895.css" rel="stylesheet"></head><body class="ms-Fabric"><noscript>You need to enable JavaScript to enable this functionality.</noscript><div id="errorRoot" style="display:none"><label id="errorHeader" class="ms-label">Error</label> <label id="errorDescription" class="ms-label">An unexpected error occurred.</label> <button id="feedbackButton" style="display:none" class="ms-button" onclick='OfficeFirstParty.UserFeedback.CollectUserFeedback(3,1,"Extensibility\\Office Scripts",{})'><label id="feedBackText"></label></button> <label id="errorFooter" class="ms-label"></label><div class="endJustifiedFlexWrapper"><button id="refreshButton" class="ms-button" onclick="location.reload(!0)">Refresh</button></div></div><div id="loadingWrapper"><div id="loading" style="visibility:hidden"><div class="loading-indicator"></div><h2 class="ms-font-m"></h2></div></div><div id="root"></div></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 12: Managing the Signal - Stoics & Epicureans</title>
+    <style>
+        :root {
+            --primary: #2c5282;
+            --secondary: #4299e1;
+            --success: #48bb78;
+            --warning: #ed8936;
+            --danger: #f56565;
+            --purple: #805ad5;
+            --teal: #319795;
+            --stoic: #2c5282;
+            --epicurean: #48bb78;
+            --attention: #f56565;
+            --background: #f7fafc;
+            --card-bg: #ffffff;
+            --text: #2d3748;
+            --text-light: #718096;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--background);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .progress-container {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 30px;
+            background: var(--border);
+            border-radius: 15px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #4299e1, #48bb78);
+            width: 0%;
+            transition: width 0.5s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .module {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            display: none;
+        }
+
+        .module.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .module h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            border-bottom: 3px solid #4299e1;
+            padding-bottom: 10px;
+        }
+
+        .module h3 {
+            color: var(--primary);
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .learning-objective {
+            background: #ebf8ff;
+            border-left: 4px solid #4299e1;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .reading-connection {
+            background: #fef5e7;
+            border-left: 4px solid #ed8936;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .reading-connection::before {
+            content: "📖 Reading Connection: ";
+            font-weight: bold;
+            color: #ed8936;
+        }
+
+        .key-concept {
+            background: #e6fffa;
+            border-left: 4px solid #319795;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .key-concept-title {
+            font-weight: bold;
+            color: #234e52;
+            margin-bottom: 8px;
+        }
+
+        .warning-box {
+            background: #fed7d7;
+            border: 3px solid #f56565;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .warning-box h3 {
+            color: #f56565;
+            margin: 0 0 15px 0;
+        }
+
+        .success-box {
+            background: #c6f6d5;
+            border: 3px solid #48bb78;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+
+        .interactive-section {
+            background: #f7fafc;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        /* Signal Audit Tools */
+        .audit-tool {
+            margin: 20px 0;
+        }
+
+        .audit-input {
+            margin: 15px 0;
+        }
+
+        .audit-input label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .audit-input input[type="number"],
+        .audit-input input[type="text"],
+        .audit-input select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1em;
+        }
+
+        /* Dichotomy Analyzer */
+        .dichotomy-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .dichotomy-card {
+            padding: 20px;
+            border-radius: 12px;
+            border: 3px solid var(--border);
+            min-height: 200px;
+        }
+
+        .dichotomy-card.controllable {
+            background: linear-gradient(135deg, #c6f6d5, #9ae6b4);
+            border-color: #48bb78;
+        }
+
+        .dichotomy-card.uncontrollable {
+            background: linear-gradient(135deg, #fed7d7, #fc8181);
+            border-color: #f56565;
+        }
+
+        .dichotomy-item {
+            background: white;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 6px;
+            font-size: 0.95em;
+        }
+
+        /* Notification Checklist */
+        .checklist {
+            margin: 20px 0;
+        }
+
+        .checklist-item {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 2px solid var(--border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .checklist-item input[type="checkbox"] {
+            margin-right: 12px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+
+        .checklist-item.checked {
+            background: #c6f6d5;
+            border-color: #48bb78;
+        }
+
+        /* Energy Bar Visualization */
+        .energy-bar-container {
+            margin: 20px 0;
+        }
+
+        .energy-bar {
+            width: 100%;
+            height: 40px;
+            background: var(--border);
+            border-radius: 20px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .energy-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #48bb78, #38a169);
+            width: 100%;
+            transition: width 0.5s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+
+        .energy-depleted {
+            background: linear-gradient(90deg, #f56565, #e53e3e) !important;
+        }
+
+        /* Signal Sources */
+        .signal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .signal-card {
+            padding: 20px;
+            border-radius: 12px;
+            border: 3px solid var(--border);
+            background: white;
+        }
+
+        .signal-card.entropy-high {
+            background: linear-gradient(135deg, #fed7d7, #fc8181);
+            border-color: #f56565;
+        }
+
+        .signal-card.constructor {
+            background: linear-gradient(135deg, #c6f6d5, #9ae6b4);
+            border-color: #48bb78;
+        }
+
+        /* Citadel Visualization */
+        .citadel-container {
+            position: relative;
+            height: 300px;
+            background: linear-gradient(135deg, #e6fffa, #b2f5ea);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+            overflow: hidden;
+        }
+
+        .citadel {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            background: #2c5282;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2em;
+            box-shadow: 0 0 0 15px #4299e1, 0 0 0 30px #63b3ed, 0 0 0 45px #90cdf4;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .external-noise {
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            background: #f56565;
+            border-radius: 50%;
+            animation: float 3s infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) translateX(0); }
+            50% { transform: translateY(-20px) translateX(10px); }
+        }
+
+        .external-noise:nth-child(1) { top: 20px; left: 20px; }
+        .external-noise:nth-child(2) { top: 50px; right: 30px; animation-delay: 0.5s; }
+        .external-noise:nth-child(3) { bottom: 40px; left: 40px; animation-delay: 1s; }
+        .external-noise:nth-child(4) { bottom: 30px; right: 50px; animation-delay: 1.5s; }
+
+        /* Garden Visualization */
+        .garden-container {
+            background: linear-gradient(135deg, #c6f6d5, #9ae6b4);
+            padding: 30px;
+            border-radius: 12px;
+            margin: 20px 0;
+            position: relative;
+        }
+
+        .garden-gate {
+            border: 3px solid #38a169;
+            padding: 20px;
+            border-radius: 8px;
+            background: white;
+            text-align: center;
+        }
+
+        /* Buttons */
+        button {
+            background: #4299e1;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+        }
+
+        button:hover {
+            background: #2c5282;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        button:disabled {
+            background: #718096;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        button.primary { background: #2c5282; }
+        button.success { background: #48bb78; }
+        button.danger { background: #f56565; }
+        button.purple { background: #805ad5; }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid var(--border);
+        }
+
+        .checkpoint {
+            background: #fff5f5;
+            border: 2px solid #f56565;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .checkpoint-title {
+            font-weight: bold;
+            color: #f56565;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 100px;
+            padding: 12px;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1em;
+            resize: vertical;
+        }
+
+        textarea:focus,
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: #4299e1;
+        }
+
+        .completed-module {
+            background: #c6f6d5;
+            padding: 10px 15px;
+            border-radius: 6px;
+            display: inline-block;
+            margin: 5px;
+            font-size: 0.9em;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .info-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .stat-display {
+            font-size: 2em;
+            font-weight: bold;
+            color: var(--primary);
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            body { padding: 10px; }
+            header h1 { font-size: 1.5em; }
+            .module { padding: 20px; }
+            .dichotomy-grid,
+            .signal-grid,
+            .two-column { grid-template-columns: 1fr; }
+        }
+
+        :focus {
+            outline: 3px solid #4299e1;
+            outline-offset: 2px;
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+
+        @media (prefers-contrast: high) {
+            :root { --border: #000000; }
+            button { border: 2px solid currentColor; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+
+        .example-box {
+            background: #edf2f7;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            border-left: 4px solid #4299e1;
+        }
+
+        .protocol-step {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border-left: 4px solid #48bb78;
+        }
+
+        .protocol-step strong {
+            color: #38a169;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header role="banner">
+            <h1>Managing the Signal</h1>
+            <p>Stoics, Epicureans, and the Input Filter</p>
+            <p style="font-size: 0.9em; margin-top: 10px;">Class 12: Module III - The Social Organism • 75-90 Minutes</p>
+        </header>
+
+        <div class="progress-container" role="region" aria-label="Learning progress">
+            <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-fill" id="progressFill">0%</div>
+            </div>
+            <div id="completedModules" aria-live="polite"></div>
+        </div>
+
+        <!-- Module 0: Introduction -->
+        <section class="module active" id="module0" role="region" aria-labelledby="module0-title">
+            <h2 id="module0-title">Introduction: The Entropy Cannon</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Understand that without a signal management strategy, you are not an agent making choices—you are a terminal displaying code written by external parties.
+            </div>
+
+            <p>Take a mental inventory of the last hour. Chances are you felt a tug—a notification, a headline designed to spark panic, an ad that made you feel incomplete.</p>
+
+            <p style="margin-top: 20px;">You don't just live in a society. You live inside a <strong>constant barrage</strong> of high-volume data: political rage, social expectations, fear, judgment, sheer noise.</p>
+
+            <div class="warning-box">
+                <h3>⚠️ The Core Problem</h3>
+                <p>The modern self exists inside what we call a <strong>High-Traffic Network</strong>. This network generates noise—or scientifically, <strong>entropy</strong>.</p>
+                <p style="margin-top: 15px;"><strong>If you accept all incoming data indiscriminately, without any filter or defense, your Identity Kernel will crash.</strong></p>
+            </div>
+
+            <h3>Three External Forces Targeting Your Personal Reference Frame (PRF)</h3>
+
+            <div class="signal-grid">
+                <div class="signal-card entropy-high">
+                    <h4 style="margin-bottom: 10px;">🎯 The Marketer</h4>
+                    <p><strong>Goal:</strong> Hack your Personal Reference Frame (PRF)</p>
+                    <p style="margin-top: 10px;"><strong>Method:</strong> Create artificial incompleteness</p>
+                    <p style="margin-top: 10px; font-style: italic;">"You can't be whole until you have this."</p>
+                </div>
+
+                <div class="signal-card entropy-high">
+                    <h4 style="margin-bottom: 10px;">🎯 The Politician</h4>
+                    <p><strong>Goal:</strong> Hack your Amygdala (fear center)</p>
+                    <p style="margin-top: 10px;"><strong>Method:</strong> Trigger the Sapolsky Limit (stress threshold)</p>
+                    <p style="margin-top: 10px; font-style: italic;">"You are existentially threatened."</p>
+                </div>
+
+                <div class="signal-card entropy-high">
+                    <h4 style="margin-bottom: 10px;">🎯 The Algorithm</h4>
+                    <p><strong>Goal:</strong> Capture your attention</p>
+                    <p style="margin-top: 10px;"><strong>Method:</strong> Feed high-arousal content (fear, outrage, anxiety)</p>
+                    <p style="margin-top: 10px; font-style: italic;">"Stay engaged. Keep scrolling."</p>
+                </div>
+            </div>
+
+            <div style="background: #805ad5; color: white; padding: 20px; border-radius: 12px; margin: 20px 0; text-align: center; font-size: 1.2em; font-weight: bold;">
+                Without a deliberate signal management strategy, you are not an independent agent. You are a Terminal displaying code written by self-interested external parties.
+            </div>
+
+            <h3>The Ancient Solution</h3>
+
+            <p>The Greeks identified this vulnerability 2,000 years ago—long before the internet. They developed two complementary protocols:</p>
+
+            <div class="two-column">
+                <div class="info-card" style="border-left-color: #2c5282;">
+                    <h4>Strategy A: Stoicism</h4>
+                    <p style="margin-top: 10px;"><strong>The Internal Firewall</strong></p>
+                    <p style="margin-top: 10px;">Hardening your response when negative signals get through</p>
+                </div>
+
+                <div class="info-card" style="border-left-color: #48bb78;">
+                    <h4>Strategy B: Epicureanism</h4>
+                    <p style="margin-top: 10px;"><strong>The External Spam Filter</strong></p>
+                    <p style="margin-top: 10px;">Curating what you allow to reach your system in the first place</p>
+                </div>
+            </div>
+
+            <div class="reading-connection">
+                Review the introduction of your reading: "The Thermodynamic Threat of the Network" (pages 1-2)
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p><strong>Before continuing:</strong> Think about the last 24 hours. Can you identify a moment when your attention or emotional state was "hijacked" by an external source? What was it?</p>
+                <textarea id="checkpoint0" aria-label="Your response" placeholder="Describe the moment when your attention was captured..."></textarea>
+            </div>
+
+            <div class="navigation">
+                <button disabled>← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: The Stoic Firewall →</button>
+            </div>
+        </section>
+
+        <!-- Module 1: The Stoic Firewall -->
+        <section class="module" id="module1" role="region" aria-labelledby="module1-title">
+            <h2 id="module1-title">Strategy A: The Stoic Firewall</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Master the Stoic Dichotomy of Control—understanding what is genuinely under your control versus what is not—and use this to maintain Core Identity Blueprint (CIB) stability.
+            </div>
+
+            <h3>Clearing the Misconception: The "Spock Fallacy"</h3>
+
+            <p>Most people think Stoicism means "having no emotion"—being like Mr. Spock from Star Trek. This is completely wrong.</p>
+
+            <p style="margin-top: 15px;"><strong>Stoicism is about the physics of control.</strong> It asks: Where should I direct my finite energy to get maximum stability?</p>
+
+            <div class="key-concept">
+                <div class="key-concept-title">Epictetus' Ultimate Algorithm</div>
+                <p>"Some things are up to us, and some things are not up to us."</p>
+                <p style="margin-top: 10px;">This is called the <strong>Dichotomy of Control</strong>, and it's the foundation of the Stoic operating system.</p>
+            </div>
+
+            <h3>The Dichotomy of Control</h3>
+
+            <div class="dichotomy-grid">
+                <div class="dichotomy-card controllable">
+                    <h4 style="text-align: center; margin-bottom: 15px;">✅ Internal Variables (YOURS)</h4>
+                    <p style="text-align: center; font-weight: bold; margin-bottom: 15px;">Your Code - Fully Controllable</p>
+                    <div class="dichotomy-item">Your opinions and judgments</div>
+                    <div class="dichotomy-item">Your aims and intentions</div>
+                    <div class="dichotomy-item">Your desires and aversions</div>
+                    <div class="dichotomy-item">Your effort and choices</div>
+                    <div class="dichotomy-item">Your response to events</div>
+                </div>
+
+                <div class="dichotomy-card uncontrollable">
+                    <h4 style="text-align: center; margin-bottom: 15px;">❌ External Variables (NOT YOURS)</h4>
+                    <p style="text-align: center; font-weight: bold; margin-bottom: 15px;">The Data - Not Controllable</p>
+                    <div class="dichotomy-item">Your body (health, aging)</div>
+                    <div class="dichotomy-item">Your property and money</div>
+                    <div class="dichotomy-item">Your reputation</div>
+                    <div class="dichotomy-item">The weather and nature</div>
+                    <div class="dichotomy-item">Other people's behavior</div>
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <h3>⚡ The Thermodynamic Insight</h3>
+                <p>Attempting to control External Variables requires <strong>infinite energy</strong>.</p>
+                <p style="margin-top: 15px;">If you base your happiness on "everyone must like me" (external), you are coupling your Identity Kernel to chaos. Your system <strong>will</strong> destabilize.</p>
+                <p style="margin-top: 15px;">If you base your happiness on "acting with integrity" (internal), your system remains stable even if the world is burning.</p>
+            </div>
+
+            <h3>The Citadel Metaphor</h3>
+
+            <p>Marcus Aurelius described the mind as an <strong>Inner Citadel</strong>—a fortress. The Stoic doesn't try to stop the war outside. They ensure the walls of the Citadel are thick enough that external chaos cannot breach the core.</p>
+
+            <div class="citadel-container">
+                <div class="external-noise" aria-hidden="true"></div>
+                <div class="external-noise" aria-hidden="true"></div>
+                <div class="external-noise" aria-hidden="true"></div>
+                <div class="external-noise" aria-hidden="true"></div>
+                <div class="citadel">
+                    Your<br>Identity<br>Kernel
+                </div>
+            </div>
+
+            <p style="text-align: center; font-style: italic; margin-top: 10px;">The external noise (red circles) cannot penetrate the protected inner citadel (blue shields)</p>
+
+            <h3>Interactive: Apply the Dichotomy</h3>
+
+            <div class="interactive-section" role="application" aria-label="Dichotomy of Control analyzer">
+                <p><strong>Enter a current source of stress in your life:</strong></p>
+                <div class="audit-input">
+                    <input type="text" id="stressSource" placeholder="E.g., 'My coworker keeps criticizing me in meetings'" aria-label="Source of stress">
+                </div>
+                <button onclick="analyzeDichotomy()" class="success" style="width: 100%; margin-top: 15px;">Analyze with Dichotomy of Control</button>
+
+                <div id="dichotomyResult" style="display: none; margin-top: 20px;"></div>
+            </div>
+
+            <div class="example-box">
+                <h4>Example: The Stoic Process</h4>
+                <p><strong>Input:</strong> "My boss insulted me in a meeting."</p>
+                <p style="margin-top: 10px;"><strong>Stoic Analysis:</strong></p>
+                <ul style="margin: 10px 0 0 30px; line-height: 2;">
+                    <li>Is the insult controllable? <strong>No.</strong></li>
+                    <li>Is my reaction controllable? <strong>Yes.</strong></li>
+                    <li>Action: Delete the "insult" emotional tag. View it as noise.</li>
+                </ul>
+                <p style="margin-top: 10px;"><strong>Output:</strong> Calmness. Allows me to choose my next move wisely instead of just reacting.</p>
+            </div>
+
+            <div class="reading-connection">
+                Review "Strategy A: The Stoic Firewall" in your reading (pages 2-3) and the discussion of Epictetus' Dichotomy of Control.
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p>Identify something in your life right now that you've been trying to control but actually can't. What would happen if you completely emotionally detached from that external variable?</p>
+                <textarea id="checkpoint1" aria-label="Your analysis" placeholder="What are you trying to control that you cannot?"></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: The Epicurean Garden →</button>
+            </div>
+        </section>
+
+        <!-- Module 2: The Epicurean Garden -->
+        <section class="module" id="module2" role="region" aria-labelledby="module2-title">
+            <h2 id="module2-title">Strategy B: The Epicurean Garden</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Understand Epicurus' definition of pleasure as ataraxia (absence of disturbance) and learn to curate your environment to minimize toxic inputs.
+            </div>
+
+            <h3>Clearing the Misconception: Not Hedonism</h3>
+
+            <p>Most people think Epicureanism means "hedonism"—sex, drugs, and rock & roll. This is the modern corrupted version.</p>
+
+            <div class="key-concept">
+                <div class="key-concept-title">Epicurus' Radical Definition of Pleasure</div>
+                <p><strong>Pleasure (Hedone) = The absence of pain in the body and trouble in the soul</strong></p>
+                <p style="margin-top: 10px;">He called this state <strong>Ataraxia</strong>—profound calm, a stable baseline, not a sensory rush.</p>
+                <p style="margin-top: 10px; font-style: italic;">Think of a quiet Sunday morning when you realize you have everything you actually need.</p>
+            </div>
+
+            <h3>The Core Insight: Why Stand in the Chaos?</h3>
+
+            <p>Stoicism says: "Build resilience to chaos." But constantly fighting off chaos requires massive energy—your Willpower Battery depletes.</p>
+
+            <p style="margin-top: 15px;"><strong>Epicurus asked a simpler question: Why are you standing in the chaos in the first place?</strong></p>
+
+            <div class="garden-container">
+                <div class="garden-gate">
+                    <h4 style="margin-bottom: 15px;">🌿 The Garden 🌿</h4>
+                    <p>Epicurus bought property outside Athens and created a sanctuary. He shut the gate.</p>
+                    <p style="margin-top: 15px;"><strong>What He Shut Out:</strong></p>
+                    <ul style="text-align: left; max-width: 400px; margin: 15px auto; line-height: 2;">
+                        <li>Politics (toxic signal)</li>
+                        <li>Pursuit of wealth (unnecessary entropy)</li>
+                        <li>Luxury and status competition</li>
+                        <li>Judgment and social drama</li>
+                    </ul>
+                    <p style="margin-top: 15px;"><strong>What He Let In:</strong></p>
+                    <ul style="text-align: left; max-width: 400px; margin: 15px auto; line-height: 2;">
+                        <li>Simple food (bread, water, cheese)</li>
+                        <li>High-quality, non-judgmental friendship</li>
+                        <li>Philosophical conversation</li>
+                        <li>Peace and stability</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h3>The Holographic Screen Principle</h3>
+
+            <p>Your awareness—what we call the <strong>Holographic Screen</strong> in our framework—is incredibly sensitive.</p>
+
+            <div style="background: white; padding: 20px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #f56565;">
+                <p><strong>If you expose it daily to toxic signals like:</strong></p>
+                <ul style="margin: 10px 0 0 30px; line-height: 2;">
+                    <li>Envy (seeing others' curated success)</li>
+                    <li>Luxury (billboard for sports car)</li>
+                    <li>Status competition (keeping up with peers)</li>
+                </ul>
+                <p style="margin-top: 15px;"><strong>Your screen starts to hallucinate needs you don't actually have.</strong></p>
+                <p style="margin-top: 10px; font-style: italic;">You see the billboard → Your mind predicts "I need that to be stable" → You immediately suffer because you don't have it.</p>
+            </div>
+
+            <div class="success-box">
+                <h4 style="margin-bottom: 15px;">The Epicurean Solution: Environmental Design</h4>
+                <p><strong>Instead of trying to resist temptation when it's in your face, remove the temptation entirely.</strong></p>
+                <ul style="margin: 10px 0 0 30px; line-height: 2;">
+                    <li>Don't rely on willpower to fight on Twitter → <strong>Delete the app</strong></li>
+                    <li>Don't hang out with toxic people and try to stay virtuous → <strong>Leave the room</strong></li>
+                    <li>Don't doom-scroll and try to stay calm → <strong>Remove the trigger</strong></li>
+                </ul>
+                <p style="margin-top: 15px; font-weight: bold;">Why burn willpower resisting input you can simply filter out?</p>
+            </div>
+
+            <h3>Interactive: Design Your Garden</h3>
+
+            <div class="interactive-section" role="application" aria-label="Garden design tool">
+                <p><strong>If you were to design your own "Epicurean Garden"—a space with zero toxic signals—what would it look like?</strong></p>
+                
+                <div class="audit-input">
+                    <label for="gardenLocation">Where would your Garden be? (Physical or digital space)</label>
+                    <textarea id="gardenLocation" placeholder="E.g., 'A quiet room with no phone, or a digital space with no social media notifications'"></textarea>
+                </div>
+
+                <div class="audit-input">
+                    <label for="gardenExclude">What would you shut OUT of your Garden? (List toxic signals)</label>
+                    <textarea id="gardenExclude" placeholder="E.g., 'News notifications, toxic friendships, social media envy triggers'"></textarea>
+                </div>
+
+                <div class="audit-input">
+                    <label for="gardenInclude">What would you let IN to your Garden? (List constructor inputs)</label>
+                    <textarea id="gardenInclude" placeholder="E.g., 'Close friends, learning materials, creative work, nature'"></textarea>
+                </div>
+
+                <button onclick="saveGarden()" class="success" style="width: 100%; margin-top: 15px;">Save My Garden Design</button>
+
+                <div id="gardenSummary" style="display: none; margin-top: 20px; padding: 20px; background: white; border-radius: 8px; border: 3px solid #48bb78;"></div>
+            </div>
+
+            <div class="reading-connection">
+                Review "Strategy B: The Epicurean Garden" in your reading (pages 2-4) and the discussion of Ataraxia and environmental design.
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p>Identify one "toxic signal" in your daily environment that you could simply remove rather than trying to resist. What's stopping you from removing it?</p>
+                <textarea id="checkpoint2" aria-label="Your environmental audit" placeholder="What toxic signal could you eliminate?"></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: The Attention Economy →</button>
+            </div>
+        </section>
+
+        <!-- Module 3: The Attention Economy -->
+        <section class="module" id="module3" role="region" aria-labelledby="module3-title">
+            <h2 id="module3-title">The Antagonist: The Attention Economy</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Understand how the Attention Economy industrializes cognitive hijacking and learn to recognize when your focus is being monetized.
+            </div>
+
+            <p>The Stoics built a citadel to protect against natural chaos. You must build one to protect against something much more precise: <strong>The Algorithm</strong>.</p>
+
+            <h3>What Is the Attention Economy?</h3>
+
+            <div style="background: white; padding: 20px; border-radius: 8px; margin: 20px 0; border-left: 4px solid #f56565;">
+                <p><strong>The Primary Commodity:</strong> Not data, not products—the focus of your Prefrontal Cortex (your slow, constructive brain)</p>
+                <p style="margin-top: 15px;"><strong>The Business Model:</strong> Tech companies capture your attention and sell it to advertisers</p>
+                <p style="margin-top: 15px;"><strong>Your Time = Their Revenue</strong></p>
+            </div>
+
+            <h3>The Thermodynamic Hack</h3>
+
+            <p>Our brains are wired by evolution to prioritize <strong>high-entropy signals</strong>: Danger, Outrage, Sex, Status threats.</p>
+
+            <div class="example-box">
+                <p><strong>If I whisper "peace," you might ignore me.</strong></p>
+                <p style="margin-top: 10px;"><strong>If I scream "FIRE!", you MUST look.</strong></p>
+                <p style="margin-top: 15px; font-weight: bold;">The Attention Economy has industrialized the scream.</p>
+            </div>
+
+            <div class="warning-box">
+                <h3>⚠️ The Algorithm's Goal</h3>
+                <p>Keep you in a persistent <strong>"Reactant" state</strong>—constantly triggering your Sapolsky Limit (stress threshold) because:</p>
+                <ul style="margin: 15px 0 0 30px; line-height: 2;">
+                    <li>An angry user clicks more</li>
+                    <li>A fearful user shares more</li>
+                    <li>An outraged user comments more</li>
+                    <li>A calm, reflective user... scrolls away</li>
+                </ul>
+                <p style="margin-top: 15px; font-weight: bold;">Your emotional energy is being monetized.</p>
+            </div>
+
+            <h3>Interactive: Calculate Your Attention Cost</h3>
+
+            <div class="interactive-section" role="application" aria-label="Attention economy calculator">
+                <p><strong>Let's calculate how much of your finite "willpower battery" you spent yesterday on high-entropy content.</strong></p>
+
+                <div class="audit-input">
+                    <label for="screenTime">How many total hours were you on screens yesterday?</label>
+                    <input type="number" id="screenTime" min="0" max="24" value="8" aria-label="Total screen time in hours">
+                </div>
+
+                <div class="audit-input">
+                    <label for="constructorTime">How many of those hours were "Constructor" activities? (Learning, creating, meaningful work)</label>
+                    <input type="number" id="constructorTime" min="0" max="24" value="3" aria-label="Constructor time in hours">
+                </div>
+
+                <div class="audit-input">
+                    <label for="neutralTime">How many hours were neutral? (Practical tasks, messaging friends)</label>
+                    <input type="number" id="neutralTime" min="0" max="24" value="2" aria-label="Neutral time in hours">
+                </div>
+
+                <button onclick="calculateAttention()" class="success" style="width: 100%; margin-top: 15px;">Calculate My Attention Economics</button>
+
+                <div id="attentionResult" style="display: none; margin-top: 20px;"></div>
+            </div>
+
+            <h3>The Result: Cognitive Entropy</h3>
+
+            <p>An hour of doom-scrolling isn't just "wasted time." It's allowing an external agent to <strong>write malware onto your Holographic Screen</strong>.</p>
+
+            <div class="signal-grid">
+                <div style="background: white; padding: 15px; border-radius: 8px; border-left: 4px solid #f56565;">
+                    <p><strong>You feel inadequate</strong></p>
+                    <p style="margin-top: 8px; font-size: 0.9em;">From curated influencer photos showing impossible lives</p>
+                </div>
+
+                <div style="background: white; padding: 15px; border-radius: 8px; border-left: 4px solid #f56565;">
+                    <p><strong>You feel terrified</strong></p>
+                    <p style="margin-top: 8px; font-size: 0.9em;">From magnified, context-free news headlines</p>
+                </div>
+
+                <div style="background: white; padding: 15px; border-radius: 8px; border-left: 4px solid #f56565;">
+                    <p><strong>You feel tribal hatred</strong></p>
+                    <p style="margin-top: 8px; font-size: 0.9em;">From rage-bait algorithms monetizing division</p>
+                </div>
+            </div>
+
+            <div style="background: #805ad5; color: white; padding: 20px; border-radius: 12px; margin: 20px 0; text-align: center; font-size: 1.2em; font-weight: bold;">
+                You are letting the market write the content of your soul. This is the ultimate surrender of agency.
+            </div>
+
+            <div class="reading-connection">
+                Review "The Antagonist: The Attention Economy" in your reading (pages 4-5) and the transcript discussion of algorithmic manipulation.
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p>Can you identify a specific algorithm or platform that has successfully captured your attention in ways that don't serve your goals? What "scream" does it use?</p>
+                <textarea id="checkpoint3" aria-label="Your algorithm analysis" placeholder="Which platform hijacks your attention and how?"></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: The Signal Audit →</button>
+            </div>
+        </section>
+
+        <!-- Module 4: The Signal Audit -->
+        <section class="module" id="module4" role="region" aria-labelledby="module4-title">
+            <h2 id="module4-title">Practical Application: The Signal Audit</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Learn the specific protocols for implementing both Epicurean filtering (curating input) and Stoic discipline (processing signal) in your daily life.
+            </div>
+
+            <p>Now we move from theory to practice. Here are the specific tools to retake command of your signal.</p>
+
+            <h3>Tool 1: The Epicurean Filter (Curate the Input)</h3>
+
+            <p><strong>Goal:</strong> Reduce the sheer volume of entropy hitting your screen before it reaches your awareness.</p>
+
+            <div class="interactive-section" role="application" aria-label="Epicurean filter checklist">
+                <h4>Protocol Step 1: The Notification Purge</h4>
+                <p style="margin-bottom: 15px;">Check off each action as you complete it:</p>
+
+                <div class="checklist">
+                    <div class="checklist-item">
+                        <label>
+                            <input type="checkbox" onchange="toggleChecklist(this)">
+                            <span>Turn off ALL news alerts and breaking news notifications</span>
+                        </label>
+                    </div>
+                    <div class="checklist-item">
+                        <label>
+                            <input type="checkbox" onchange="toggleChecklist(this)">
+                            <span>Turn off "Like" and comment notifications from social media</span>
+                        </label>
+                    </div>
+                    <div class="checklist-item">
+                        <label>
+                            <input type="checkbox" onchange="toggleChecklist(this)">
+                            <span>Turn off marketing emails and promotional alerts</span>
+                        </label>
+                    </div>
+                    <div class="checklist-item">
+                        <label>
+                            <input type="checkbox" onchange="toggleChecklist(this)">
+                            <span>Disable App badge counts (those red notification bubbles)</span>
+                        </label>
+                    </div>
+                    <div class="checklist-item">
+                        <label>
+                            <input type="checkbox" onchange="toggleChecklist(this)">
+                            <span>Keep ONLY: Texts/calls from real people (BioBonds)</span>
+                        </label>
+                    </div>
+                </div>
+
+                <h4 style="margin-top: 30px;">Protocol Step 2: The Unfollow Audit</h4>
+                <p style="margin-bottom: 15px;">For every account you follow, ask this question:</p>
+
+                <div style="background: white; padding: 20px; border-radius: 8px; border-left: 4px solid #48bb78;">
+                    <p style="font-weight: bold; font-size: 1.1em; margin-bottom: 15px;">"Does this input increase my Constructor Capacity (teach/inspire me) OR increase my Entropy (make me anxious/envious)?"</p>
+                    <p style="margin-top: 15px;">If it's entropy → <strong>Unfollow/Mute</strong>. Be ruthless. You are weeding the Garden.</p>
+                </div>
+
+                <div class="audit-input" style="margin-top: 20px;">
+                    <label for="unfollowList">List accounts/sources you will unfollow or mute:</label>
+                    <textarea id="unfollowList" placeholder="E.g., 'Political rage accounts, envy-triggering influencers, doom-news sources'"></textarea>
+                </div>
+
+                <h4 style="margin-top: 30px;">Protocol Step 3: The Friction Strategy</h4>
+                <p style="margin-bottom: 15px;">Make "bad" inputs harder to reach. Add friction to entropy.</p>
+
+                <div class="checklist">
+                    <div class="checklist-item">
+                        <label>
+                            <input type="checkbox" onchange="toggleChecklist(this)">
+                            <span>Delete time-wasting apps from phone (force browser login if needed)</span>
+                        </label>
+                    </div>
+                    <div class="checklist-item">
+                        <label>
+                            <input type="checkbox" onchange="toggleChecklist(this)">
+                            <span>Use website blockers during deep work time</span>
+                        </label>
+                    </div>
+                    <div class="checklist-item">
+                        <label>
+                            <input type="checkbox" onchange="toggleChecklist(this)">
+                            <span>Move phone to different room during focused work</span>
+                        </label>
+                    </div>
+                    <div class="checklist-item">
+                        <label>
+                            <input type="checkbox" onchange="toggleChecklist(this)">
+                            <span>Schedule specific times to check email (not continuously)</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Tool 2: The Stoic Pause (Harden the Response)</h3>
+
+            <p><strong>Goal:</strong> Process the entropy that slips through the filter without crashing the system.</p>
+
+            <div class="interactive-section" style="background: linear-gradient(135deg, #e6fffa, #b2f5ea);">
+                <h4>The Core Philosophy</h4>
+                <div style="background: #2c5282; color: white; padding: 20px; border-radius: 8px; text-align: center; font-size: 1.2em; font-weight: bold; margin: 15px 0;">
+                    "It is not the event that disturbs me, but my judgment of the event."<br>
+                    <span style="font-size: 0.8em; margin-top: 10px; display: block;">— Epictetus</span>
+                </div>
+
+                <h4 style="margin-top: 25px;">Protocol Step 1: The 3-Second Gap</h4>
+                <div class="protocol-step">
+                    <p><strong>When you read a headline, an insult, or a disturbing text:</strong></p>
+                    <p style="margin-top: 10px;">DO NOT REACT. Wait 3 seconds.</p>
+                    <p style="margin-top: 10px; font-style: italic;">This allows the signal to travel from your Amygdala (fast/reactant) to your Prefrontal Cortex (slow/constructor).</p>
+                </div>
+
+                <h4 style="margin-top: 25px;">Protocol Step 2: The Control Check</h4>
+                <div class="protocol-step">
+                    <p><strong>Ask: "Is this event under my control?"</strong></p>
+                    <ul style="margin: 10px 0 0 30px; line-height: 2;">
+                        <li>Event: "A politician said something stupid" → NOT controllable → <strong>Delete from emotional RAM</strong></li>
+                        <li>Event: "My friend is hurt" → Under my influence → <strong>Engage and help</strong></li>
+                    </ul>
+                </div>
+
+                <h4 style="margin-top: 25px;">Protocol Step 3: The Reframing (View from Above)</h4>
+                <div class="protocol-step">
+                    <p><strong>Marcus Aurelius' technique: Zoom Out</strong></p>
+                    <p style="margin-top: 10px;">Close Up: "This traffic jam is a tragedy!"</p>
+                    <p style="margin-top: 10px;">Zoom Out: "I am a tiny ant on a spinning rock. This is statistically insignificant."</p>
+                    <p style="margin-top: 10px; font-weight: bold;">Result: The emotional spike collapses. You preserve your energy.</p>
+                </div>
+            </div>
+
+            <h3>Interactive: Build Your Signal Protocol</h3>
+
+            <div class="interactive-section" role="application" aria-label="Personal protocol builder">
+                <p><strong>Choose ONE specific scenario where you will apply BOTH tools this week:</strong></p>
+
+                <div class="audit-input">
+                    <label for="protocolScenario">Describe the scenario:</label>
+                    <textarea id="protocolScenario" placeholder="E.g., 'When I wake up and feel the urge to check social media immediately'"></textarea>
+                </div>
+
+                <div class="audit-input">
+                    <label for="epicureanResponse">Epicurean Filter (Prevention): What will you change to avoid the trigger?</label>
+                    <textarea id="epicureanResponse" placeholder="E.g., 'Phone stays in another room overnight. No checking until after breakfast.'"></textarea>
+                </div>
+
+                <div class="audit-input">
+                    <label for="stoicResponse">Stoic Pause (Processing): If the signal gets through anyway, how will you respond?</label>
+                    <textarea id="stoicResponse" placeholder="E.g., '3-second pause. Ask: Is scrolling right now under my control? Yes. Does it serve my goals? No. Close app.'"></textarea>
+                </div>
+
+                <button onclick="saveProtocol()" class="success" style="width: 100%; margin-top: 15px;">Save My Signal Management Protocol</button>
+
+                <div id="protocolSummary" style="display: none; margin-top: 20px;"></div>
+            </div>
+
+            <div class="reading-connection">
+                Review "Practical Application: The Signal Audit" in your reading (pages 5-6) and the specific protocols for notification management and response discipline.
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Check Your Understanding</div>
+                <p>Which of the two tools (Epicurean Filter or Stoic Pause) feels more challenging for you personally? Why?</p>
+                <textarea id="checkpoint4" aria-label="Your self-assessment" placeholder="Which tool is harder for you and why?"></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="nextModule()" class="primary">Next: Synthesis & Professional Application →</button>
+            </div>
+        </section>
+
+        <!-- Module 5: Synthesis -->
+        <section class="module" id="module5" role="region" aria-labelledby="module5-title">
+            <h2 id="module5-title">Synthesis: The Professional Signal Manager</h2>
+            
+            <div class="learning-objective" role="note">
+                <strong>Learning Objective:</strong> Understand why signal management is your competitive advantage and synthesize both strategies into a complete dual-layer defense system.
+            </div>
+
+            <h3>The Error of the Modern Student</h3>
+
+            <div class="warning-box">
+                <h3>❌ The Reversed Protocols</h3>
+                <p><strong>Most students fail because they reverse the strategies:</strong></p>
+                <ul style="margin: 15px 0 0 30px; line-height: 2;">
+                    <li>They have <strong>Stoic standards for the Environment</strong>: "Everyone must be nice to me! The world must be fair!"</li>
+                    <li>They have <strong>Epicurean standards for the Self</strong>: "I can't help how I feel! I have no discipline!"</li>
+                </ul>
+                <p style="margin-top: 15px; font-weight: bold;">This is a recipe for disaster. You're trying to control the uncontrollable while refusing to control the controllable.</p>
+            </div>
+
+            <div class="success-box">
+                <h3>✅ The Meta-Constructor's Approach</h3>
+                <p><strong>Flip it:</strong></p>
+                <ul style="margin: 15px 0 0 30px; line-height: 2;">
+                    <li><strong>Ruthless Curation of the Input</strong> (Epicurean): Design your environment to minimize noise</li>
+                    <li><strong>Ruthless Discipline of the Response</strong> (Stoic): Maintain code integrity regardless of what gets through</li>
+                </ul>
+            </div>
+
+            <h3>The Dual-Layer Defense</h3>
+
+            <div style="background: white; padding: 30px; border-radius: 12px; margin: 20px 0; border: 3px solid #805ad5;">
+                <h4 style="color: #805ad5; margin-bottom: 20px; text-align: center;">The Complete System</h4>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px;">
+                    <div style="background: #c6f6d5; padding: 20px; border-radius: 8px; border: 3px solid #48bb78;">
+                        <h4 style="text-align: center; margin-bottom: 15px;">Layer 1: Outer Defense</h4>
+                        <p style="text-align: center; font-weight: bold; margin-bottom: 10px;">Epicurean Filter</p>
+                        <p style="font-size: 0.95em;"><strong>Action:</strong> Control your environment. Curate your BioBonds. Limit media consumption. Design your life to minimize unnecessary entropy.</p>
+                        <p style="margin-top: 10px; font-style: italic;">Why waste energy fighting battles you don't have to fight?</p>
+                    </div>
+
+                    <div style="background: #bfdbfe; padding: 20px; border-radius: 8px; border: 3px solid #2c5282;">
+                        <h4 style="text-align: center; margin-bottom: 15px;">Layer 2: Inner Defense</h4>
+                        <p style="text-align: center; font-weight: bold; margin-bottom: 10px;">Stoic Citadel</p>
+                        <p style="font-size: 0.95em;"><strong>Action:</strong> When negative signals get through (inevitable), engage the Stoic Protocol. Control your judgment and response.</p>
+                        <p style="margin-top: 10px; font-style: italic;">You can't hide forever. But you can choose your response.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Your Professional Competitive Advantage</h3>
+
+            <p>As you enter your career, this skill becomes crucial. Most professionals are <strong>"Open Loops"</strong>:</p>
+
+            <div class="two-column">
+                <div style="background: #fed7d7; padding: 20px; border-radius: 8px; border-left: 4px solid #f56565;">
+                    <h4 style="margin-bottom: 15px;">❌ The Open Loop Professional</h4>
+                    <ul style="line-height: 2;">
+                        <li>Checks email every 5 minutes</li>
+                        <li>Reacts to every Slack ping</li>
+                        <li>In "Continuous Partial Attention"</li>
+                        <li>CIB is fragmented</li>
+                        <li>Low-value, reactive work</li>
+                    </ul>
+                </div>
+
+                <div style="background: #c6f6d5; padding: 20px; border-radius: 8px; border-left: 4px solid #48bb78;">
+                    <h4 style="margin-bottom: 15px;">✅ The Closed Loop Professional</h4>
+                    <ul style="line-height: 2;">
+                        <li>Blocks "Deep Work" time (Garden)</li>
+                        <li>Calm in crisis when others panic (Citadel)</li>
+                        <li>Focused, sustained attention</li>
+                        <li>CIB coherent and stable</li>
+                        <li>High-value, strategic work</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p style="margin-top: 20px; font-weight: bold; font-size: 1.1em;">They manage the signal. They maintain the Code Integrity required to solve complex problems. They have agency.</p>
+
+            <h3>Interactive: Your Complete Signal Management Plan</h3>
+
+            <div class="interactive-section" role="application" aria-label="Complete signal management plan">
+                <h4 style="margin-bottom: 15px;">Commit to Your Protocol</h4>
+
+                <div class="audit-input">
+                    <label for="weekCommitment">This week, I will implement these specific changes:</label>
+                    <textarea id="weekCommitment" placeholder="List your concrete commitments..." style="min-height: 120px;"></textarea>
+                </div>
+
+                <div class="audit-input">
+                    <label for="measureSuccess">How will I measure success? What will be different by next week?</label>
+                    <textarea id="measureSuccess" placeholder="E.g., 'I will have reduced screen time by 2 hours daily. I will not have checked social media before noon any day this week.'"></textarea>
+                </div>
+
+                <div class="audit-input">
+                    <label for="anticipateObstacles">What obstacles do I anticipate, and how will I address them?</label>
+                    <textarea id="anticipateObstacles" placeholder="E.g., 'FOMO from friends → I will explain I'm doing a signal audit experiment. Boredom → I will have a book ready.'"></textarea>
+                </div>
+
+                <button onclick="finalizeProtocol()" class="success" style="width: 100%; margin-top: 15px;">Finalize My Signal Management Plan</button>
+
+                <div id="finalPlan" style="display: none; margin-top: 20px;"></div>
+            </div>
+
+            <div class="reading-connection">
+                Review the complete synthesis in your reading (pages 6-7) and the discussion of professional signal management in the transcript.
+            </div>
+
+            <div style="background: #c6f6d5; padding: 20px; border-radius: 8px; margin: 30px 0; text-align: center;">
+                <h3 style="margin-bottom: 10px;">🎓 Class 12 Complete!</h3>
+                <p><strong>You now have a dual-layer defense system:</strong></p>
+                <ul style="text-align: left; margin: 10px auto; max-width: 600px; line-height: 2;">
+                    <li>The Stoic Firewall: Internal hardening and response discipline</li>
+                    <li>The Epicurean Garden: External curation and input filtering</li>
+                    <li>Understanding of the Attention Economy as adversary</li>
+                    <li>Specific protocols for notification management and emotional control</li>
+                    <li>Professional signal management as competitive advantage</li>
+                </ul>
+                <p style="margin-top: 15px; font-weight: bold;">You are reclaiming agency over your attention and identity.</p>
+                <button onclick="downloadResponses()" class="success" style="margin-top: 15px;">
+                    📥 Download Your Complete Signal Audit
+                </button>
+            </div>
+
+            <div class="checkpoint">
+                <div class="checkpoint-title">✓ Final Study Questions</div>
+                <p>Answer these three questions from your reading:</p>
+                <ol style="margin: 15px 0 15px 20px; line-height: 2;">
+                    <li><strong>The Digital Audit:</strong> What % of yesterday's screen time was "High Entropy" content?</li>
+                    <li><strong>The Control Test:</strong> Apply the Dichotomy to a current stress—what's controllable vs. not?</li>
+                    <li><strong>The Garden Design:</strong> What would your ideal "zero toxic signals" space look like?</li>
+                </ol>
+                <textarea id="checkpointFinal" aria-label="Your final synthesis" placeholder="Answer all three study questions..." style="min-height: 150px;"></textarea>
+            </div>
+
+            <div class="navigation">
+                <button onclick="prevModule()">← Previous</button>
+                <button onclick="location.reload()" class="primary">↻ Start Over</button>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // State management
+        let currentModule = 0;
+        const totalModules = 6;
+        let responses = {};
+
+        // Progress tracking
+        function updateProgress() {
+            const progress = Math.round((currentModule / totalModules) * 100);
+            const progressFill = document.getElementById('progressFill');
+            progressFill.style.width = progress + '%';
+            progressFill.textContent = progress + '%';
+            progressFill.setAttribute('aria-valuenow', progress);
+
+            const completed = document.getElementById('completedModules');
+            const moduleNames = [
+                'Introduction', 'Stoic Firewall', 'Epicurean Garden',
+                'Attention Economy', 'Signal Audit', 'Synthesis'
+            ];
+            
+            let html = '';
+            for (let i = 0; i < currentModule; i++) {
+                html += '<span class="completed-module">✓ ' + moduleNames[i] + '</span>';
+            }
+            completed.innerHTML = html;
+        }
+
+        // Navigation
+        function nextModule() {
+            document.getElementById('module' + currentModule).classList.remove('active');
+            currentModule++;
+            if (currentModule < totalModules) {
+                document.getElementById('module' + currentModule).classList.add('active');
+                updateProgress();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        function prevModule() {
+            if (currentModule > 0) {
+                document.getElementById('module' + currentModule).classList.remove('active');
+                currentModule--;
+                document.getElementById('module' + currentModule).classList.add('active');
+                updateProgress();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // Dichotomy Analyzer
+        function analyzeDichotomy() {
+            const stress = document.getElementById('stressSource').value.trim();
+            if (!stress) {
+                alert('Please enter a source of stress');
+                return;
+            }
+
+            responses.dichotomyAnalysis = stress;
+
+            const result = document.getElementById('dichotomyResult');
+            result.style.display = 'block';
+            
+            result.innerHTML = '<div style="background: white; padding: 20px; border-radius: 8px; border: 3px solid #2c5282;">' +
+                '<h4 style="color: #2c5282; margin-bottom: 15px;">Stoic Analysis</h4>' +
+                '<p><strong>Your situation:</strong> ' + stress + '</p>' +
+                '<div style="margin-top: 20px; padding: 15px; background: #fed7d7; border-radius: 6px;">' +
+                '<p><strong>Step 1: Identify the External Variables (NOT under your control)</strong></p>' +
+                '<ul style="margin: 10px 0 0 30px; line-height: 2;">' +
+                '<li>Other people\'s behavior and opinions</li>' +
+                '<li>The past (already happened)</li>' +
+                '<li>External circumstances and events</li>' +
+                '<li>Your body\'s automatic stress response</li>' +
+                '</ul>' +
+                '</div>' +
+                '<div style="margin-top: 15px; padding: 15px; background: #c6f6d5; border-radius: 6px;">' +
+                '<p><strong>Step 2: Identify the Internal Variables (UNDER your control)</strong></p>' +
+                '<ul style="margin: 10px 0 0 30px; line-height: 2;">' +
+                '<li>Your judgment of the situation</li>' +
+                '<li>Your chosen response and actions</li>' +
+                '<li>Your effort and intention</li>' +
+                '<li>Whether you let this disturb your core peace</li>' +
+                '</ul>' +
+                '</div>' +
+                '<div style="margin-top: 20px; padding: 15px; background: #ebf8ff; border-radius: 6px; border-left: 4px solid #4299e1;">' +
+                '<p style="font-weight: bold; margin-bottom: 10px;">The Stoic Protocol:</p>' +
+                '<p>1. Accept that the external variable cannot be controlled (stop wasting energy)</p>' +
+                '<p style="margin-top: 8px;">2. Focus 100% of your energy on your response (which you DO control)</p>' +
+                '<p style="margin-top: 8px;">3. Delete the "disturbance" tag. This is just data, not a threat to your Identity Kernel.</p>' +
+                '</div>' +
+                '</div>';
+        }
+
+        // Garden Design
+        function saveGarden() {
+            const location = document.getElementById('gardenLocation').value.trim();
+            const exclude = document.getElementById('gardenExclude').value.trim();
+            const include = document.getElementById('gardenInclude').value.trim();
+
+            if (!location || !exclude || !include) {
+                alert('Please complete all three fields');
+                return;
+            }
+
+            responses.gardenDesign = { location, exclude, include };
+
+            const summary = document.getElementById('gardenSummary');
+            summary.style.display = 'block';
+            
+            summary.innerHTML = '<h4 style="color: #48bb78; margin-bottom: 15px;">🌿 Your Epicurean Garden Blueprint 🌿</h4>' +
+                '<div style="margin: 15px 0; padding: 15px; background: #f7fafc; border-radius: 6px;">' +
+                '<p><strong>Location:</strong></p>' +
+                '<p style="margin-top: 8px;">' + location + '</p>' +
+                '</div>' +
+                '<div style="margin: 15px 0; padding: 15px; background: #fed7d7; border-radius: 6px;">' +
+                '<p><strong>🚫 Excluded (Toxic Signals):</strong></p>' +
+                '<p style="margin-top: 8px;">' + exclude + '</p>' +
+                '</div>' +
+                '<div style="margin: 15px 0; padding: 15px; background: #c6f6d5; border-radius: 6px;">' +
+                '<p><strong>✅ Included (Constructor Inputs):</strong></p>' +
+                '<p style="margin-top: 8px;">' + include + '</p>' +
+                '</div>' +
+                '<p style="margin-top: 20px; font-weight: bold; text-align: center;">This is your sanctuary. Guard it ruthlessly.</p>';
+        }
+
+        // Attention Calculator
+        function calculateAttention() {
+            const total = parseFloat(document.getElementById('screenTime').value);
+            const constructor = parseFloat(document.getElementById('constructorTime').value);
+            const neutral = parseFloat(document.getElementById('neutralTime').value);
+            
+            const entropy = total - constructor - neutral;
+            const entropyPercent = Math.round((entropy / total) * 100);
+            const constructorPercent = Math.round((constructor / total) * 100);
+
+            responses.attentionEconomics = { total, constructor, neutral, entropy };
+
+            const result = document.getElementById('attentionResult');
+            result.style.display = 'block';
+
+            let energyColor = entropyPercent > 50 ? '#f56565' : entropyPercent > 30 ? '#ed8936' : '#48bb78';
+            let diagnosis = '';
+
+            if (entropyPercent > 50) {
+                diagnosis = '<div style="background: #fed7d7; padding: 15px; border-radius: 8px; border: 3px solid #f56565;">' +
+                    '<h4 style="color: #f56565; margin-bottom: 10px;">⚠️ CRITICAL: Entropy Overload</h4>' +
+                    '<p>More than half your screen time is feeding the Algorithm, not your goals. Your Identity Kernel is under siege.</p>' +
+                    '</div>';
+            } else if (entropyPercent > 30) {
+                diagnosis = '<div style="background: #fed7aa; padding: 15px; border-radius: 8px; border: 3px solid #ed8936;">' +
+                    '<h4 style="color: #ed8936; margin-bottom: 10px;">⚠ WARNING: High Entropy Load</h4>' +
+                    '<p>A significant portion of your attention is being monetized. Time to audit and filter.</p>' +
+                    '</div>';
+            } else {
+                diagnosis = '<div style="background: #c6f6d5; padding: 15px; border-radius: 8px; border: 3px solid #48bb78;">' +
+                    '<h4 style="color: #48bb78; margin-bottom: 10px;">✓ Healthy Signal Management</h4>' +
+                    '<p>You are maintaining good boundaries between constructor and entropy time.</p>' +
+                    '</div>';
+            }
+            
+            result.innerHTML = '<div style="background: white; padding: 20px; border-radius: 8px; border: 3px solid #805ad5;">' +
+                '<h4 style="margin-bottom: 15px;">Your Attention Economics</h4>' +
+                '<div style="margin: 20px 0;">' +
+                '<div style="display: flex; justify-content: space-between; margin-bottom: 10px;">' +
+                '<span><strong>Constructor Time:</strong> ' + constructor + ' hours (' + constructorPercent + '%)</span>' +
+                '<span style="color: #48bb78;">✓</span>' +
+                '</div>' +
+                '<div style="display: flex; justify-content: space-between; margin-bottom: 10px;">' +
+                '<span><strong>Neutral Time:</strong> ' + neutral + ' hours</span>' +
+                '<span style="color: #718096;">○</span>' +
+                '</div>' +
+                '<div style="display: flex; justify-content: space-between; margin-bottom: 10px;">' +
+                '<span><strong>Entropy Time:</strong> ' + entropy.toFixed(1) + ' hours (' + entropyPercent + '%)</span>' +
+                '<span style="color: #f56565;">✗</span>' +
+                '</div>' +
+                '</div>' +
+                '<div class="energy-bar-container" style="margin: 20px 0;">' +
+                '<div class="energy-bar">' +
+                '<div class="energy-fill ' + (entropyPercent > 50 ? 'energy-depleted' : '') + '" style="width: ' + entropyPercent + '%;">' +
+                entropyPercent + '% Entropy' +
+                '</div>' +
+                '</div>' +
+                '</div>' +
+                '<div style="margin-top: 20px;">' + diagnosis + '</div>' +
+                '<p style="margin-top: 20px; font-style: italic;">Remember: Every hour of entropy time is an hour where external agents are writing code onto your Holographic Screen.</p>' +
+                '</div>';
+        }
+
+        // Checklist Toggle
+        function toggleChecklist(checkbox) {
+            const item = checkbox.closest('.checklist-item');
+            if (checkbox.checked) {
+                item.classList.add('checked');
+            } else {
+                item.classList.remove('checked');
+            }
+        }
+
+        // Save Protocol
+        function saveProtocol() {
+            const scenario = document.getElementById('protocolScenario').value.trim();
+            const epicurean = document.getElementById('epicureanResponse').value.trim();
+            const stoic = document.getElementById('stoicResponse').value.trim();
+
+            if (!scenario || !epicurean || !stoic) {
+                alert('Please complete all three fields');
+                return;
+            }
+
+            responses.signalProtocol = { scenario, epicurean, stoic };
+
+            const summary = document.getElementById('protocolSummary');
+            summary.style.display = 'block';
+            
+            summary.innerHTML = '<div style="background: white; padding: 20px; border-radius: 8px; border: 3px solid #805ad5;">' +
+                '<h4 style="color: #805ad5; margin-bottom: 15px;">Your Signal Management Protocol</h4>' +
+                '<div style="margin: 15px 0; padding: 15px; background: #f7fafc; border-radius: 6px;">' +
+                '<p><strong>Scenario:</strong></p>' +
+                '<p style="margin-top: 8px;">' + scenario + '</p>' +
+                '</div>' +
+                '<div style="margin: 15px 0; padding: 15px; background: #c6f6d5; border-radius: 6px; border-left: 4px solid #48bb78;">' +
+                '<p><strong>🌿 Layer 1: Epicurean Filter (Prevention)</strong></p>' +
+                '<p style="margin-top: 8px;">' + epicurean + '</p>' +
+                '</div>' +
+                '<div style="margin: 15px 0; padding: 15px; background: #bfdbfe; border-radius: 6px; border-left: 4px solid #2c5282;">' +
+                '<p><strong>🛡️ Layer 2: Stoic Pause (Processing)</strong></p>' +
+                '<p style="margin-top: 8px;">' + stoic + '</p>' +
+                '</div>' +
+                '<p style="margin-top: 20px; font-weight: bold; text-align: center;">This is your dual-layer defense. Practice it this week.</p>' +
+                '</div>';
+        }
+
+        // Finalize Protocol
+        function finalizeProtocol() {
+            const commitment = document.getElementById('weekCommitment').value.trim();
+            const success = document.getElementById('measureSuccess').value.trim();
+            const obstacles = document.getElementById('anticipateObstacles').value.trim();
+
+            if (!commitment || !success || !obstacles) {
+                alert('Please complete all three fields');
+                return;
+            }
+
+            responses.finalCommitment = { commitment, success, obstacles };
+
+            const plan = document.getElementById('finalPlan');
+            plan.style.display = 'block';
+            
+            plan.innerHTML = '<div style="background: white; padding: 25px; border-radius: 12px; border: 3px solid #805ad5;">' +
+                '<h4 style="color: #805ad5; margin-bottom: 20px; text-align: center;">Your Signal Management Commitment</h4>' +
+                '<div style="margin: 20px 0; padding: 20px; background: #ebf8ff; border-radius: 8px; border-left: 4px solid #4299e1;">' +
+                '<p><strong>This Week I Will:</strong></p>' +
+                '<p style="margin-top: 10px; white-space: pre-wrap;">' + commitment + '</p>' +
+                '</div>' +
+                '<div style="margin: 20px 0; padding: 20px; background: #c6f6d5; border-radius: 8px; border-left: 4px solid #48bb78;">' +
+                '<p><strong>Success Metrics:</strong></p>' +
+                '<p style="margin-top: 10px; white-space: pre-wrap;">' + success + '</p>' +
+                '</div>' +
+                '<div style="margin: 20px 0; padding: 20px; background: #fed7aa; border-radius: 8px; border-left: 4px solid #ed8936;">' +
+                '<p><strong>Anticipated Obstacles & Solutions:</strong></p>' +
+                '<p style="margin-top: 10px; white-space: pre-wrap;">' + obstacles + '</p>' +
+                '</div>' +
+                '<div style="margin-top: 25px; padding: 20px; background: #805ad5; color: white; border-radius: 8px; text-align: center;">' +
+                '<p style="font-size: 1.1em; font-weight: bold;">You are now a Signal Manager.</p>' +
+                '<p style="margin-top: 10px;">You have the protocols. Implementation begins now.</p>' +
+                '</div>' +
+                '</div>';
+        }
+
+        // Download responses
+        function downloadResponses() {
+            const checkpoints = [
+                'checkpoint0', 'checkpoint1', 'checkpoint2', 
+                'checkpoint3', 'checkpoint4', 'checkpointFinal'
+            ];
+            
+            const labels = [
+                'Introduction: Attention Hijacking Moment',
+                'Module 1: Uncontrollable Variable Analysis',
+                'Module 2: Toxic Signal to Remove',
+                'Module 3: Algorithm Analysis',
+                'Module 4: Tool Challenge Assessment',
+                'Final Study Questions'
+            ];
+            
+            let content = 'CLASS 12: MANAGING THE SIGNAL - LEARNING RESPONSES\n';
+            content += '='.repeat(70) + '\n\n';
+            
+            checkpoints.forEach((id, i) => {
+                const textarea = document.getElementById(id);
+                if (textarea && textarea.value.trim()) {
+                    content += labels[i] + '\n';
+                    content += '-'.repeat(70) + '\n';
+                    content += textarea.value.trim() + '\n\n';
+                }
+            });
+
+            // Add Garden Design
+            if (responses.gardenDesign) {
+                content += 'EPICUREAN GARDEN DESIGN\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'Location: ' + responses.gardenDesign.location + '\n\n';
+                content += 'Excluded (Toxic Signals):\n' + responses.gardenDesign.exclude + '\n\n';
+                content += 'Included (Constructor Inputs):\n' + responses.gardenDesign.include + '\n\n';
+            }
+
+            // Add Signal Protocol
+            if (responses.signalProtocol) {
+                content += 'SIGNAL MANAGEMENT PROTOCOL\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'Scenario: ' + responses.signalProtocol.scenario + '\n\n';
+                content += 'Epicurean Filter (Prevention):\n' + responses.signalProtocol.epicurean + '\n\n';
+                content += 'Stoic Pause (Processing):\n' + responses.signalProtocol.stoic + '\n\n';
+            }
+
+            // Add Final Commitment
+            if (responses.finalCommitment) {
+                content += 'WEEKLY COMMITMENT\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'Actions:\n' + responses.finalCommitment.commitment + '\n\n';
+                content += 'Success Metrics:\n' + responses.finalCommitment.success + '\n\n';
+                content += 'Obstacles & Solutions:\n' + responses.finalCommitment.obstacles + '\n\n';
+            }
+
+            // Add Attention Economics
+            if (responses.attentionEconomics) {
+                content += 'ATTENTION ECONOMICS AUDIT\n';
+                content += '='.repeat(70) + '\n\n';
+                content += 'Total Screen Time: ' + responses.attentionEconomics.total + ' hours\n';
+                content += 'Constructor Time: ' + responses.attentionEconomics.constructor + ' hours\n';
+                content += 'Neutral Time: ' + responses.attentionEconomics.neutral + ' hours\n';
+                content += 'Entropy Time: ' + responses.attentionEconomics.entropy.toFixed(1) + ' hours\n\n';
+            }
+
+            // Add Unfollow List
+            const unfollowList = document.getElementById('unfollowList');
+            if (unfollowList && unfollowList.value.trim()) {
+                content += 'UNFOLLOW/MUTE LIST\n';
+                content += '='.repeat(70) + '\n\n';
+                content += unfollowList.value.trim() + '\n\n';
+            }
+            
+            content += '\nCompleted: ' + new Date().toLocaleString();
+            content += '\n\nCLASS 12 COMPLETE: Stoic Firewall + Epicurean Garden protocols mastered.';
+            content += '\nYou now have dual-layer defense against the Attention Economy.';
+            
+            const blob = new Blob([content], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'class_12_signal_management_responses.txt';
+            a.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // Initialize
+        window.addEventListener('load', function() {
+            updateProgress();
+            document.querySelector('h1').focus();
+        });
+    </script>
+</body>
+</html>
